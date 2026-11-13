@@ -151,26 +151,25 @@
   },
   {
     "title": "BraveGuard: From Open-World Threats to Safer Computer-Use Agents",
-    "venue": "arXiv 2026",
-    "year": "2026",
+    "venue": "Findings of EACL 2027",
+    "year": "2027",
     "citations": 2,
-    "authors": "Yunhao Feng, Xiaohu Du, Xinhao Deng, Yifan Ding, Ming Wen, Yixu Wang, Yuxiang Xie, Baihui Zheng, Yingshui Tan, Yige Li, and others",
+    "authors": "Yunhao Feng, Xiaohu Du, Xinhao Deng, Yifan Ding, Ming Wen, Yixu Wang, Yuxiang Xie, Baihui Zheng, Yingshui Tan, Yige Li, Yutao Wu, Kerui Cao, Wenke Huang, Yanming Guo, Xingjun Ma, Yu-Gang Jiang",
     "highlight": "Self-evolving guard-model training from open-world threat signals and realistic agent trajectories.",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=7xD7XIUAAAAJ&citation_for_view=7xD7XIUAAAAJ:Tyk-4Ss8FVUC",
+    "url": "https://arxiv.org/abs/2606.01166",
     "links": [
       {
-        "label": "Scholar",
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=7xD7XIUAAAAJ&citation_for_view=7xD7XIUAAAAJ:Tyk-4Ss8FVUC"
-      },
-      {
-        "label": "arXiv",
+        "label": "Paper",
         "url": "https://arxiv.org/abs/2606.01166"
       },
       {
         "label": "Code",
         "url": "https://github.com/Yunhao-Feng/BraveGuard"
       }
-    ]
+    ],
+    "id": "braveguard",
+    "highlight_zh": "基于开放世界威胁信号与真实智能体执行轨迹，构建自演化的安全检测模型训练框架。",
+    "selected_order": 5
   },
   {
     "title": "PaperAsk: A Benchmark for Reliability Evaluation of LLMs in Paper Search and Reading",
@@ -191,8 +190,7 @@
       }
     ],
     "id": "paperask",
-    "highlight_zh": "围绕引文检索、内容提取、论文发现与论断验证四类任务，评估大模型科研助手的可靠性。",
-    "selected_order": 5
+    "highlight_zh": "围绕引文检索、内容提取、论文发现与论断验证四类任务，评估大模型科研助手的可靠性。"
   },
   {
     "title": "When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems",

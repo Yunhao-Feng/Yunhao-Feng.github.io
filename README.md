@@ -22,7 +22,7 @@ Then open `http://127.0.0.1:8765/`.
 - `data/publications.json`: publication metadata and verified resource links.
 - `resume/Photo.png`: profile portrait.
 
-Only publications with a `selected_order` appear on the homepage. The selected order is SkillTrojan, AgentHazard, BackdoorAgent, JAIL, and PaperAsk. Other entries remain in the data file.
+Only publications with a `selected_order` appear on the homepage. The selected order is SkillTrojan, AgentHazard, BackdoorAgent, JAIL, and BraveGuard. Other entries, including PaperAsk, remain in the data file.
 
 After editing publication data, CSS, or JavaScript, regenerate the static HTML:
 
@@ -36,11 +36,12 @@ Generated articles are between the `PUBLICATIONS:START` / `PUBLICATIONS:END` com
 
 The existing scheduled Scholar workflow refreshes citation metadata and renders the curated selection. It preserves manually curated venues, years, links, and order; newly discovered papers are not automatically selected.
 
-## Content notes (2026-11-03)
+## Content notes (2026-11-13)
 
-- News records the owner-confirmed 2026 acceptances: Findings of ACL × 1, ICML × 2, ACM Multimedia × 1, NeurIPS × 1, and WWW × 1. Exact acceptance months were not supplied, so the page shows the year only.
+- News records the owner-confirmed 2026 acceptances: Findings of ACL 2026 × 1, ICML 2026 × 2, ACM Multimedia 2026 × 1, NeurIPS 2026 × 1, WWW 2026 × 1, and Findings of EACL 2027 × 1. The News date reflects the acceptance year, while venue labels retain the conference year; the page shows the year only.
+- BraveGuard is accepted to Findings of EACL 2027 and replaces PaperAsk in the selected publications, as requested by the owner. Its full author list and resource links follow the paper and official repository.
 - The NeurIPS paper is [ShadowFPT](https://arxiv.org/abs/2610.22871). The two ICML papers are SkillTrojan and [FakeWorld 1.0](https://proceedings.mlr.press/v306/gao26g.html). News intentionally omits paper titles.
-- Research experience follows the supplied résumé: Fudan visiting student first, followed by Ant Group, Alibaba Future Living Lab, and JD Explore Academy.
+- Research experience follows the supplied résumé: Fudan visiting student first, followed by Ant Group, Alibaba Future Living Lab, and JD Explore Academy. The biography names Prof. Xingjun Ma as the Fudan visiting advisor, as confirmed by the owner.
 - Service and the four highlighted awards follow the owner's supplied list, including ACL ARR, TCSVT, IJMIR, and the 2024 NUDT National Defense Science and Technology Scholarship. Qingyun and KStar dates were not supplied and are not inferred.
 - JAIL is labelled “Accepted 2026” to reflect the résumé; its publisher assigns the article to volume 333 (January 2027).
 - Per the owner's preference, neither JAIL nor PaperAsk has a Code link. Data links are shown only for verified public releases.
@@ -51,6 +52,7 @@ The existing scheduled Scholar workflow refreshes citation metadata and renders 
 - AgentHazard: [paper](https://arxiv.org/abs/2604.02947), [official repository](https://github.com/Yunhao-Feng/AgentHazard), [dataset](https://huggingface.co/datasets/Yunhao-Feng/AgentHazard).
 - BackdoorAgent: [ACL Anthology](https://aclanthology.org/2026.findings-acl.791/), [official repository](https://github.com/Yunhao-Feng/BackdoorAgent).
 - JAIL: [publisher DOI](https://doi.org/10.1016/j.eswa.2026.133684).
+- BraveGuard: [paper](https://arxiv.org/abs/2606.01166), [official repository](https://github.com/Yunhao-Feng/BraveGuard).
 - PaperAsk: [paper](https://arxiv.org/abs/2510.22242), [benchmark data](https://github.com/wuyoscar/PaperAsk/tree/main/test_cases). Its repository distinguishes released data from evaluation code that is not yet released.
 
 ## Deployment
