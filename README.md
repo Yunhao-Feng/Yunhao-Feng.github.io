@@ -36,13 +36,13 @@ Generated articles are between the `PUBLICATIONS:START` / `PUBLICATIONS:END` com
 
 The existing scheduled Scholar workflow refreshes citation metadata and renders the curated selection. It preserves manually curated venues, years, links, and order; newly discovered papers are not automatically selected.
 
-## Content notes (2026-11-13)
+## Content notes (2026-11-30)
 
 - News records the owner-confirmed 2026 acceptances: Findings of ACL 2026 × 1, ICML 2026 × 2, ACM Multimedia 2026 × 1, NeurIPS 2026 × 1, WWW 2026 × 1, and Findings of EACL 2027 × 1. The News date reflects the acceptance year, while venue labels retain the conference year; the page shows the year only.
 - BraveGuard is accepted to Findings of EACL 2027 and replaces PaperAsk in the selected publications, as requested by the owner. Its full author list and resource links follow the paper and official repository.
 - The NeurIPS paper is [ShadowFPT](https://arxiv.org/abs/2610.22871). The two ICML papers are SkillTrojan and [FakeWorld 1.0](https://proceedings.mlr.press/v306/gao26g.html). News intentionally omits paper titles.
 - Research experience follows the supplied résumé: Fudan visiting student first, followed by Ant Group, Alibaba Future Living Lab, and JD Explore Academy. The biography names Prof. Xingjun Ma as the Fudan visiting advisor, as confirmed by the owner.
-- Service and the four highlighted awards follow the owner's supplied list, including ACL ARR, TCSVT, IJMIR, and the 2024 NUDT National Defense Science and Technology Scholarship. Qingyun and KStar dates were not supplied and are not inferred.
+- Service and the five highlighted awards follow the owner's supplied list, including ACL ARR, TCSVT, IJMIR, the 2024 NUDT National Defense Science and Technology Scholarship, and the Zhou Mingxi (周明鸂) Scholarship. Qingyun, KStar, and Zhou Mingxi Scholarship dates were not supplied and are not inferred.
 - JAIL is labelled “Accepted 2026” to reflect the résumé; its publisher assigns the article to volume 333 (January 2027).
 - Per the owner's preference, neither JAIL nor PaperAsk has a Code link. Data links are shown only for verified public releases.
 
