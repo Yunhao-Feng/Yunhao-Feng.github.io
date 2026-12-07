@@ -13,6 +13,7 @@ const translations = {
   interest3: '计算机操作智能体、编程智能体与科研助手的可靠性评测。',
   collaboration: '欢迎在可信大模型与 AI 智能体方向开展学术交流与合作。',
   newsTitle: "最新动态",
+  newsAAAI: "✨ 一篇论文被 <strong>AAAI 2027（AISI Track）</strong>录用！",
   newsEACL: "✨ 一篇论文被 <strong>Findings of EACL 2027</strong> 录用！",
   newsNeurips: "✨ 一篇论文被 <strong>NeurIPS 2026</strong> 录用！",
   newsMM: "✨ 一篇论文被 <strong>ACM Multimedia 2026</strong> 录用！",

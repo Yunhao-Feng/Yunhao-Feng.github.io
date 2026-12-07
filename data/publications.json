@@ -308,5 +308,33 @@
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=7xD7XIUAAAAJ&citation_for_view=7xD7XIUAAAAJ:qjMakFHDy7sC"
       }
     ]
+  },
+  {
+    "id": "scamweb",
+    "title": "ScamWeb: A Multimodal Benchmark for Grounded Understanding of Cyber-enabled Fraud Webpages",
+    "venue": "AAAI 2027 · Artificial Intelligence for Social Impact (AISI) Track",
+    "year": "2027",
+    "authors": "Nan Li, Zhihua Wang, Ziyang Chen, Yunhao Feng, Songyang Wu",
+    "highlight": "A multimodal benchmark for detecting fraud webpages, classifying scam types, localizing evidence, and explaining deceptive content.",
+    "highlight_zh": "面向欺诈网页检测、诈骗类型识别、证据定位与欺骗性内容解释的多模态评测基准。",
+    "url": "https://openreview.net/forum?id=EfMCBjBmje",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://kirito14it.github.io/papers/scamweb.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Kirito14IT/ScamWeb"
+      },
+      {
+        "label": "Data",
+        "url": "https://huggingface.co/datasets/kirco567/ScamWeb-Dataset"
+      },
+      {
+        "label": "Project",
+        "url": "https://kirito14it.github.io/ScamWeb/"
+      }
+    ]
   }
 ]

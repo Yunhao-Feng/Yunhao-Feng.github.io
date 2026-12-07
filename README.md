@@ -36,9 +36,10 @@ Generated articles are between the `PUBLICATIONS:START` / `PUBLICATIONS:END` com
 
 The existing scheduled Scholar workflow refreshes citation metadata and renders the curated selection. It preserves manually curated venues, years, links, and order; newly discovered papers are not automatically selected.
 
-## Content notes (2026-11-30)
+## Content notes (2026-12-07)
 
-- News records the owner-confirmed 2026 acceptances: Findings of ACL 2026 × 1, ICML 2026 × 2, ACM Multimedia 2026 × 1, NeurIPS 2026 × 1, WWW 2026 × 1, and Findings of EACL 2027 × 1. The News date reflects the acceptance year, while venue labels retain the conference year; the page shows the year only.
+- News records the owner-confirmed 2026 acceptances: Findings of ACL 2026 × 1, ICML 2026 × 2, ACM Multimedia 2026 × 1, NeurIPS 2026 × 1, WWW 2026 × 1, Findings of EACL 2027 × 1, and AAAI 2027 (AISI Track) × 1. The News date reflects the acceptance year, while venue labels retain the conference year; the page shows the year only.
+- ScamWeb is accepted to the AAAI 2027 Artificial Intelligence for Social Impact (AISI) Track. Its metadata uses the owner-provided OpenReview author list and the public project resources. It is retained in the publication data without changing the curated five-paper selection.
 - BraveGuard is accepted to Findings of EACL 2027 and replaces PaperAsk in the selected publications, as requested by the owner. Its full author list and resource links follow the paper and official repository.
 - The NeurIPS paper is [ShadowFPT](https://arxiv.org/abs/2610.22871). The two ICML papers are SkillTrojan and [FakeWorld 1.0](https://proceedings.mlr.press/v306/gao26g.html). News intentionally omits paper titles.
 - Research experience follows the supplied résumé: Fudan visiting student first, followed by Ant Group, Alibaba Future Living Lab, and JD Explore Academy. The biography names Prof. Xingjun Ma as the Fudan visiting advisor, as confirmed by the owner.
@@ -53,6 +54,7 @@ The existing scheduled Scholar workflow refreshes citation metadata and renders 
 - BackdoorAgent: [ACL Anthology](https://aclanthology.org/2026.findings-acl.791/), [official repository](https://github.com/Yunhao-Feng/BackdoorAgent).
 - JAIL: [publisher DOI](https://doi.org/10.1016/j.eswa.2026.133684).
 - BraveGuard: [paper](https://arxiv.org/abs/2606.01166), [official repository](https://github.com/Yunhao-Feng/BraveGuard).
+- ScamWeb: [OpenReview](https://openreview.net/forum?id=EfMCBjBmje), [public paper](https://kirito14it.github.io/papers/scamweb.pdf), [project](https://kirito14it.github.io/ScamWeb/), [code](https://github.com/Kirito14IT/ScamWeb), [dataset](https://huggingface.co/datasets/kirco567/ScamWeb-Dataset).
 - PaperAsk: [paper](https://arxiv.org/abs/2510.22242), [benchmark data](https://github.com/wuyoscar/PaperAsk/tree/main/test_cases). Its repository distinguishes released data from evaluation code that is not yet released.
 
 ## Deployment
