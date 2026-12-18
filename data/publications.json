@@ -242,7 +242,35 @@
       }
     ],
     "id": "jail",
-    "highlight_zh": "通过自适应多轮越狱评测，研究大模型安全对齐在持续交互中的局限性。",
+    "highlight_zh": "通过自适应多轮越狱评测，研究大模型安全对齐在持续交互中的局限性。"
+  },
+  {
+    "id": "hazardauditor",
+    "title": "HazardAuditor: From Executable Threats to Safer Computer-Use Agents",
+    "venue": "ICLR 2027",
+    "year": "2027",
+    "authors": "Yunhao Feng, Ruixiao Lin, Ming Wen, Yanming Guo, Xingjun Ma, Yutao Wu, Xinhao Deng, Shouling Ji",
+    "highlight": "HazardAuditor evaluates the safety of computer-use agents by examining their actions and the results of those actions across an entire task.",
+    "highlight_zh": "HazardAuditor 根据计算机操作智能体在完整任务中的行为及其执行结果评估安全性。",
+    "url": "https://arxiv.org/abs/2609.15134",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2609.15134"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Yunhao-Feng/HazardAuditor"
+      },
+      {
+        "label": "Model",
+        "url": "https://huggingface.co/Yunhao-Feng/HazardAuditor"
+      },
+      {
+        "label": "Project",
+        "url": "https://yunhao-feng.github.io/HazardAuditor/"
+      }
+    ],
     "selected_order": 4
   },
   {
