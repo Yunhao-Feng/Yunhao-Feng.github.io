@@ -38,9 +38,8 @@ The existing scheduled Scholar workflow refreshes citation metadata and renders 
 
 ## Content notes (2026-12-23)
 
-- News lists one paper each for ICLR 2027, Findings of EACL 2027, NeurIPS 2026, ACM Multimedia 2026, ICML 2026, and Findings of ACL 2026. The entries omit paper titles.
+- News lists one paper each for ICLR 2027, Findings of EACL 2027, ACM Multimedia 2026, ICML 2026, and Findings of ACL 2026. The entries omit paper titles.
 - BraveGuard is accepted to Findings of EACL 2027 and replaces PaperAsk in the selected publications, as requested by the owner. Its full author list and resource links follow the paper and official repository.
-- The NeurIPS paper is [ShadowFPT](https://arxiv.org/abs/2610.22871).
 - Research experience follows the supplied résumé: Fudan visiting student first, followed by Ant Group, Alibaba Future Living Lab, and JD Explore Academy. The biography names Prof. Xingjun Ma as the Fudan visiting advisor, as confirmed by the owner.
 - Service and the five highlighted awards follow the owner's supplied list, including ACL ARR, TCSVT, IJMIR, the 2024 NUDT National Defense Science and Technology Scholarship, and the Zhou Mingxi (周明鸂) Scholarship. Qingyun, KStar, and Zhou Mingxi Scholarship dates were not supplied and are not inferred.
 - JAIL is labelled “Accepted 2026” to reflect the résumé; its publisher assigns the article to volume 333 (January 2027).

@@ -15,7 +15,6 @@ const translations = {
   newsTitle: "最新动态",
   newsICLR: "✨ 一篇论文被 <strong>ICLR 2027</strong> 录用！",
   newsEACL: "✨ 一篇论文被 <strong>Findings of EACL 2027</strong> 录用！",
-  newsNeurips: "✨ 一篇论文被 <strong>NeurIPS 2026</strong> 录用！",
   newsMM: "✨ 一篇论文被 <strong>ACM Multimedia 2026</strong> 录用！",
   newsICML: "✨ 一篇论文被 <strong>ICML 2026</strong> 录用！",
   newsACL: "✨ 一篇论文被 <strong>Findings of ACL 2026</strong> 录用！",
