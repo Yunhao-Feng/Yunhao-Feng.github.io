@@ -36,13 +36,11 @@ Generated articles are between the `PUBLICATIONS:START` / `PUBLICATIONS:END` com
 
 The existing scheduled Scholar workflow refreshes citation metadata and renders the curated selection. It preserves manually curated venues, years, links, and order; newly discovered papers are not automatically selected.
 
-## Content notes (2026-12-18)
+## Content notes (2026-12-23)
 
-- The 2027 News entry announces two ICLR 2027 acceptances, including HazardAuditor.
-- The 2026 News entries cover Findings of ACL 2026 × 1, ICML 2026 × 2, ACM Multimedia 2026 × 1, NeurIPS 2026 × 1, WWW 2026 × 1, Findings of EACL 2027 × 1, and AAAI 2027 (AISI Track) × 1.
-- ScamWeb is accepted to the AAAI 2027 Artificial Intelligence for Social Impact (AISI) Track. Its metadata uses the owner-provided OpenReview author list and the public project resources. It is retained in the publication data without changing the curated five-paper selection.
+- News lists one paper each for ICLR 2027, Findings of EACL 2027, NeurIPS 2026, ACM Multimedia 2026, ICML 2026, and Findings of ACL 2026. The entries omit paper titles.
 - BraveGuard is accepted to Findings of EACL 2027 and replaces PaperAsk in the selected publications, as requested by the owner. Its full author list and resource links follow the paper and official repository.
-- The NeurIPS paper is [ShadowFPT](https://arxiv.org/abs/2610.22871). The two ICML papers are SkillTrojan and [FakeWorld 1.0](https://proceedings.mlr.press/v306/gao26g.html). News intentionally omits paper titles.
+- The NeurIPS paper is [ShadowFPT](https://arxiv.org/abs/2610.22871).
 - Research experience follows the supplied résumé: Fudan visiting student first, followed by Ant Group, Alibaba Future Living Lab, and JD Explore Academy. The biography names Prof. Xingjun Ma as the Fudan visiting advisor, as confirmed by the owner.
 - Service and the five highlighted awards follow the owner's supplied list, including ACL ARR, TCSVT, IJMIR, the 2024 NUDT National Defense Science and Technology Scholarship, and the Zhou Mingxi (周明鸂) Scholarship. Qingyun, KStar, and Zhou Mingxi Scholarship dates were not supplied and are not inferred.
 - JAIL is labelled “Accepted 2026” to reflect the résumé; its publisher assigns the article to volume 333 (January 2027).
